@@ -190,4 +190,4 @@ and `main.py`/`app/runtime_paths.py` already take care of:
   aren't grubtech's own API) still needs `playwright install chromium`
   run once on the target machine — PyInstaller can't bundle a browser
   for you. See the comments in `menu_toolkit.spec` for details.
-#   G r u b t e c h _ m e n u _ t o o l k i t 
+#
