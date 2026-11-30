@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sla7 El Contet — Toolkit
 
 This is your original single-file `image_downloader.py` script, rebuilt
@@ -192,3 +193,6 @@ and `main.py`/`app/runtime_paths.py` already take care of:
   for you. See the comments in `menu_toolkit.spec` for details.
 #   G r u b t e c h _ m e n u _ t o o l k i t  
  
+=======
+# Grubtech_menu_toolkit
+>>>>>>> 8b6e6a621f717fa1aa2d7ab46a69f21c6ac25d41
